@@ -33,3 +33,4 @@ Soundboard game in the list, and click _Control Editor_. From there, here are yo
  - **To resize buttons** on the grid, simply grab the handles on the edges of each button.
  - **To move buttons** on the grid around, simple grab and the drag the buttons.
 **Finally**, once you have made all your changes, click save on the top right of the Dev Labs. Once you've done this. Click the _Load Changes from Beam_ button.
+![Dev Lab Example](http://deek.io/soundwave/wiki/devlab.png)
