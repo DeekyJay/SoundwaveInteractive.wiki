@@ -40,3 +40,7 @@ No.
 
 **In the Dev Lab, can I rename the game?**  
 No, the game must stay as the default Soundwave Interactive Soundboard
+
+**The soundboard does not seem to connect to Beam. What can I do?**  
+This issue is usually because an anti-virus or firewall is blocking the application. Make an exception for this application.  
+Attempt to run the application as an Administrator, or even right click and troubleshoot compatibility. The settings it recommends should help it.
