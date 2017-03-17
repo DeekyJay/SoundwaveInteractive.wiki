@@ -65,7 +65,7 @@ These issues have only been reported happening on Windows and the majority of th
 **Step 1)** Search for "Allow an app through Windows Firewall" in the start menu  
 ![Search For Firewall](http://soundwave.deek.io/wikidata/searchforallow.gif)  
 **Step 2)** Once inside the firewall application, click "Change Settings", click "Allow Another App..", then click "Browse" on the new window.   
-![Inside Firewall](http://soundwave.deek.io/wikidata/searchforallow.gif)  
+![Inside Firewall](http://soundwave.deek.io/wikidata/insideallow.gif)  
 **Step 3)** Navigate to your user’s AppData folder. Inside the Local folder, there is a "Soundwave Interactive" folder. Inside that folder, there may be various "app-<version>" folders. Go inside the latest version and add the "Soundwave Interactive.exe". Make sure both Public and Private checkboxes next to it are checked on.  
 ![Navigate](http://soundwave.deek.io/wikidata/navigate.gif)  
 **Step 4)** Click "OK" and test it out!  
