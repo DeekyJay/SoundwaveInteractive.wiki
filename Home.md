@@ -33,7 +33,7 @@ Soundboard game in the list, and click _Control Editor_. From there, here are yo
  - **To resize buttons** on the grid, simply grab the handles on the edges of each button.
  - **To move buttons** on the grid around, simple grab and the drag the buttons.
 **Finally**, once you have made all your changes, click save on the top right of the Dev Labs. Once you've done this. Click the _Load Changes from Beam_ button.
-![Dev Lab Example](http://deek.io/soundwave/wiki/devlab.png)
+![Dev Lab Example](http://deek.io/soundwave/wikidata/devlab.png)
 
 **In the Dev Lab, can the soundboard have multiple states?**  
 No.
@@ -63,9 +63,9 @@ These issues have only been reported happening on Windows and the majority of th
  - "C:\Users\<PC username>\AppData\Local\Soundwave Interactive\app-<version>\Soundwave Interactive.exe"
 #### Windows 10 Windows Firewall Guide
 **Step 1)** Search for "Allow an app through Windows Firewall" in the start menu  
-![Search For Firewall](http://soundwave.deek.io/wiki/searchforallow.gif)  
+![Search For Firewall](http://soundwave.deek.io/wikidata/searchforallow.gif)  
 **Step 2)** Once inside the firewall application, click "Change Settings", click "Allow Another App..", then click "Browse" on the new window.   
-![Inside Firewall](http://soundwave.deek.io/wiki/searchforallow.gif)  
+![Inside Firewall](http://soundwave.deek.io/wikidata/searchforallow.gif)  
 **Step 3)** Navigate to your user’s AppData folder. Inside the Local folder, there is a "Soundwave Interactive" folder. Inside that folder, there may be various "app-<version>" folders. Go inside the latest version and add the "Soundwave Interactive.exe". Make sure both Public and Private checkboxes next to it are checked on.  
-![Navigate](http://soundwave.deek.io/wiki/navigate.gif)  
+![Navigate](http://soundwave.deek.io/wikidata/navigate.gif)  
 **Step 4)** Click "OK" and test it out!  
