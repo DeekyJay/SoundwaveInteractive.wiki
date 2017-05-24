@@ -68,4 +68,4 @@ These issues have only been reported happening on Windows and the majority of th
 ![Inside Firewall](http://soundwave.deek.io/wikidata/insideallow.gif)  
 **Step 3)** Navigate to your user’s AppData folder. Inside the Local folder, there is a "Soundwave Interactive" folder. Inside that folder, there may be various "app-<version>" folders. Go inside the latest version and add the "Soundwave Interactive.exe". Make sure both Public and Private checkboxes next to it are checked on.  
 ![Navigate](http://soundwave.deek.io/wikidata/navigate.gif)  
-**Step 4)** Click "OK" and test it out!  
+**Step 4)** Click "OK", **RESTART** the application, and test it out!  
